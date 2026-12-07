@@ -1,6 +1,6 @@
 <h1 align="center">Umair Baig</h1>
 
-<p align="center"><strong>Solution Architect · Full Stack Engineer · Open Source Creator</strong></p>
+<p align="center"><strong> Architect · Full Stack Engineer · Open Source Creator</strong></p>
 
 <h3 align="center">I build things I wish existed.</h3>
 
